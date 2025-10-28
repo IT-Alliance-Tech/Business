@@ -2,7 +2,6 @@ import { useState } from "react";
 import { Row, Col, Drawer } from "antd";
 import { withTranslation, TFunction } from "react-i18next";
 import Container from "../../common/Container";
-import { SvgIcon } from "../../common/SvgIcon";
 import { Button } from "../../common/Button";
 import {
   HeaderSection,
@@ -58,9 +57,13 @@ const Header = ({ t }: { t: TFunction }) => {
     <HeaderSection>
       <Container>
         <Row justify="space-between">
+          {/* Text-based business name in exact Contact button color */}
           <LogoContainer to="/" aria-label="homepage">
-            <SvgIcon src="logo.svg" width="101px" height="64px" />
+            <h1 style={{ margin: 0, fontSize: "24px", fontWeight: "700", color: "#1890ff" }}>
+              BizCore
+            </h1>
           </LogoContainer>
+
           <NotHidden>
             <MenuItem />
           </NotHidden>
